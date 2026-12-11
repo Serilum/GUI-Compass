@@ -1,6 +1,6 @@
 package com.serilum.guicompass.config;
 
-import com.natamus.collective.config.DuskConfig;
+import com.serilum.collective.config.DuskConfig;
 import com.serilum.guicompass.util.Reference;
 
 import java.util.Arrays;

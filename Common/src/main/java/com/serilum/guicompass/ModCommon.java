@@ -1,7 +1,7 @@
 package com.serilum.guicompass;
 
-import com.natamus.collective.globalcallbacks.CollectiveGuiCallback;
-import com.natamus.collective.services.Services;
+import com.serilum.collective.globalcallbacks.CollectiveGuiCallback;
+import com.serilum.collective.services.Services;
 import com.serilum.guicompass.config.ConfigHandler;
 import com.serilum.guicompass.events.GUIEvent;
 

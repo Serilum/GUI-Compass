@@ -2,9 +2,9 @@ package com.serilum.guicompass.events;
 
 import com.mojang.blaze3d.platform.Window;
 import org.joml.Matrix3x2fStack;
-import com.natamus.collective.functions.ColourFunctions;
-import com.natamus.collective.functions.GUIFunctions;
-import com.natamus.collective.functions.PlayerFunctions;
+import com.serilum.collective.functions.ColourFunctions;
+import com.serilum.collective.functions.GUIFunctions;
+import com.serilum.collective.functions.PlayerFunctions;
 import com.serilum.guicompass.config.ConfigHandler;
 import com.serilum.guicompass.util.Util;
 import net.minecraft.client.DeltaTracker;
